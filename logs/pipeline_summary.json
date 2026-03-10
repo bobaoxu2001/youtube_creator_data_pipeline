@@ -1,0 +1,26 @@
+{
+  "start_time": "2026-03-10T05:48:22.745554+00:00",
+  "end_time": "2026-03-10T05:50:35.428720+00:00",
+  "total_channels": 200,
+  "total_videos": 1400,
+  "creators_final": 200,
+  "row_counts": {
+    "seed_channels": 200,
+    "channel_metrics": 200,
+    "video_metrics": 1400,
+    "video_features": 1400,
+    "creator_features": 200
+  },
+  "quota_estimate": {
+    "estimated_units": 20696,
+    "request_count": 302,
+    "failed_requests": 106
+  },
+  "outputs": {
+    "seed_channels_csv": "/Users/xuao/Documents/2025 找工作/111/youtube_creator_data_pipeline/data/raw/seed_channels.csv",
+    "channel_metrics_csv": "/Users/xuao/Documents/2025 找工作/111/youtube_creator_data_pipeline/data/raw/channel_metrics.csv",
+    "video_metrics_csv": "/Users/xuao/Documents/2025 找工作/111/youtube_creator_data_pipeline/data/raw/video_metrics.csv",
+    "video_features_csv": "/Users/xuao/Documents/2025 找工作/111/youtube_creator_data_pipeline/data/processed/video_features.csv",
+    "creator_features_csv": "/Users/xuao/Documents/2025 找工作/111/youtube_creator_data_pipeline/data/processed/creator_features.csv"
+  }
+}
